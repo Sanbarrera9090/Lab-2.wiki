@@ -14,6 +14,9 @@
 
 ## 4: Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la asignación de VLAN mostrada en la Tabla 2.
 
+![WhatsApp Image 2022-09-26 at 22 05 09](https://user-images.githubusercontent.com/78422799/192422365-e62c75de-ab27-4081-aae9-4e388effeb6e.jpeg)
+
+
 ## 5: Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
       Comando en
       Comando CONF T
