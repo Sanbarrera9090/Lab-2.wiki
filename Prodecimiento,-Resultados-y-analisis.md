@@ -11,6 +11,7 @@
 
 
 ## 3: Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+     se uso el comando ipconfig en un pc con el fin de mirar que ip quedo configurada en la pc 
 
 ## 4: Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la asignación de VLAN mostrada en la Tabla 2.
 
