@@ -7,6 +7,9 @@
      Se configuro cada uno de los pc con cada una de las ip, mascara de sub red y default gateway dadas 
      en la tabla 
 
+![MicrosoftTeams-image (2)](https://user-images.githubusercontent.com/78422799/192421114-3f5489d3-0b61-4357-8b18-95672b896cc2.png)
+
+
 ## 3: Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
 ## 4: Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la asignación de VLAN mostrada en la Tabla 2.
