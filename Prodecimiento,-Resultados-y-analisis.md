@@ -64,5 +64,8 @@
 
 
 ## 9: Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+![31248309](https://user-images.githubusercontent.com/78422799/192424788-5f6f4671-46fc-4148-916a-4fb62a467850.jpg)
+
+
     
 ## 10: Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer (vista simulación).
