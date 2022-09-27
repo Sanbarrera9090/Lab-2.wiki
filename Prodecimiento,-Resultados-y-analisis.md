@@ -38,6 +38,9 @@
 
     Fue seleccionado el Switch 0 (2), ya que este es el que esta comunicando el switch 0 y el switch 0(1)
    
+![WhatsApp Image 2022-09-26 at 22 04 00](https://user-images.githubusercontent.com/78422799/192422302-4f3a9755-530e-498d-a6cd-750747a78cf0.jpeg)
+
+
 ## 9: Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
     
 ## 10: Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer (vista simulación).
