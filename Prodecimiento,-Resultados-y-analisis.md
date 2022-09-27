@@ -7,7 +7,15 @@
 ## 4: Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la asignación de VLAN mostrada en la Tabla 2.
 
 ## 5: Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
-
+      Comando en
+      Comando CONF T
+      Comando #vlan 10 para crear la vlan 10
+      Comando #name para asignar el nombre
+      Comando #vlan 20 para crear la vlan 10
+      Comando #vlan 30 para crear la vlan 10
+      Comando #inter
+      Comando #switchport mode acces
+      Comando #ex
 ## 6: Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada.
 
 ## 7: Si en el punto 6 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
