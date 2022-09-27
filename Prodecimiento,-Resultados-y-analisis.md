@@ -17,11 +17,18 @@
       Comando #switchport mode acces
       Comando #ex
 ## 6: Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada.
+      Comando conf T
+      Comando interdf0.6
+      Comando switchport mode acces 
+      Comando #switchport mode acces + numero de la VLAN
+      Con todos los puertos seleccionados con el fin de crear conectividad con los pcs de la misma VLAN
 
 ## 7: Si en el punto 6 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
-
+    No hubo problema
 ## 8: Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
-
+    Fue seleccionado el Switch 0 (2)
+    Comando interrange f0/0.1 hasta el 3
+    Comando switch mode trunk
 ## 9: Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
-
+    
 ## 10: Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer (vista simulación).
