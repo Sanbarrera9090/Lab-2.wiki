@@ -1,5 +1,8 @@
 ## 1: Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811
 
+![MicrosoftTeams-image (1)](https://user-images.githubusercontent.com/78422799/192421046-4d32dbd9-7267-478c-a8cf-7734876e6df5.png)
+
+
 ## 2: Realice la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de pasos propuestos en las lecturas recomendadas. Asigne manualmente a cada una de las interfaces de red las direcciones IP mostradas en la Tabla 1 (Donde X es su número de grupo de trabajo. Revisar la sección de Anexo). Considere el módulo 0 para las interfaces FastEthernet de los switches.    
      Se configuro cada uno de los pc con cada una de las ip, mascara de sub red y default gateway dadas 
      en la tabla 
