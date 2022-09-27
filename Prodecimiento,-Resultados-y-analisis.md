@@ -40,7 +40,7 @@
       Con todos los puertos seleccionados con el fin de crear conectividad con los pcs de la misma VLAN
 
 ## 7: Si en el punto 6 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
-    No hubo problema
+    No hubo problema 👍
 ## 8: Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
     se uso el comando mostrado en pantalla 
 
