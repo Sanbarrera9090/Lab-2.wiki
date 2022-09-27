@@ -43,6 +43,10 @@
       Comando switchport mode acces 
       Comando #switchport mode acces + numero de la VLAN
       Con todos los puertos seleccionados con el fin de crear conectividad con los pcs de la misma VLAN
+
+      Para poder verificar la conectividad entre VLANS se mandaban mensajes entre PCs pertenecientes al 
+      misma VLAN con el fin de poder verificar la conectividad
+
 ![WhatsApp Image 2022-09-26 at 22 20 18](https://user-images.githubusercontent.com/78422799/192424440-2e09e341-7705-4dfe-a2c9-ef1d7c8ef7a1.jpeg)
 
 
