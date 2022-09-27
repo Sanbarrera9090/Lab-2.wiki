@@ -48,6 +48,9 @@
 
 ## 7: Si en el punto 6 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
     No hubo problema 👍
+![5f376d94395b8](https://user-images.githubusercontent.com/78422799/192424526-f272dbb6-9aab-4ef8-93c1-f28b3bd197ea.jpeg)
+
+
 ## 8: Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
     se uso el comando mostrado en pantalla 
 
