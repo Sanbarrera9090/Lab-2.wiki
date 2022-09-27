@@ -70,4 +70,7 @@
     
 ## 10: Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer (vista simulación).
 
+![WhatsApp Image 2022-09-26 at 22 30 26](https://user-images.githubusercontent.com/78422799/192425431-10aa14d7-98bf-46de-96f0-cb1db40fab83.jpeg)
+![WhatsApp Image 2022-09-26 at 22 30 26 (1)](https://user-images.githubusercontent.com/78422799/192425440-94bd77be-0b01-4d84-8be9-fa598eaacd05.jpeg)
+
 
