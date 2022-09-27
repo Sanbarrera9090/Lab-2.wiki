@@ -73,4 +73,5 @@
 ![WhatsApp Image 2022-09-26 at 22 30 26](https://user-images.githubusercontent.com/78422799/192425431-10aa14d7-98bf-46de-96f0-cb1db40fab83.jpeg)
 ![WhatsApp Image 2022-09-26 at 22 30 26 (1)](https://user-images.githubusercontent.com/78422799/192425440-94bd77be-0b01-4d84-8be9-fa598eaacd05.jpeg)
 
+      Aqui se ve como las conexiones entre PCs entre las mismas VLANS se ve una conexión y entre PCs con diferentes VLANS se ve como no hay comunicación
 
